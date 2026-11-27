@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Black (Nova AI Style) -->
+    <color name="background_primary">#0A0A0A</color>
+    <color name="background_secondary">#111111</color>
+    <color name="background_tertiary">#161616</color>
+    <color name="surface_card">#1A1A1A</color>
+    <color name="surface_elevated">#222222</color>
+
+    <!-- Gold Accents -->
+    <color name="gold_primary">#C5A059</color>
+    <color name="gold_secondary">#B8860B</color>
+    <color name="gold_dark">#8B6914</color>
+    <color name="gold_light">#D4AF37</color>
+    <color name="gold_glow">#C5A059</color>
+
+    <!-- Subtle Gray -->
+    <color name="gray_light">#888888</color>
+    <color name="gray_medium">#666666</color>
+    <color name="gray_dark">#444444</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="text_tertiary">#A0A0A0</color>
+    <color name="text_on_color">#FFFFFF</color>
+    <color name="text_gold">#C5A059</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_amber">#FF9800</color>
+    <color name="info_blue">#2196F3</color>
+
+    <!-- Glow Effects -->
+    <color name="glow_gold">#C5A059</color>
+    <color name="glow_soft">#444444</color>
+
+    <!-- Dividers -->
+    <color name="divider_light">#2A2A2A</color>
+    <color name="divider_dark">#1A1A1A</color>
+
+    <!-- Launcher -->
+    <color name="ic_launcher_background">#0A0A0A</color>
+</resources>

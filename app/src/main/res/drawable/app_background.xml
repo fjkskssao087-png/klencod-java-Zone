@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep Black Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:startColor="#0A0A0A"
+                android:endColor="#111111"
+                android:angle="135" />
+        </shape>
+    </item>
+
+    <!-- Subtle Gold Glow Top Left -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="600dp"
+                android:centerX="15%"
+                android:centerY="15%"
+                android:startColor="#C5A059"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+
+    <!-- Subtle Gold Glow Bottom Right -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="500dp"
+                android:centerX="85%"
+                android:centerY="85%"
+                android:startColor="#B8860B"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+</layer-list>
