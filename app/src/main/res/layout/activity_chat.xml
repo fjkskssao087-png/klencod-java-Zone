@@ -27,7 +27,6 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:padding="@dimen/margin_medium"
-            android:stackFromReverse="true"
             android:transcriptMode="alwaysScroll" />
 
     </androidx.core.widget.NestedScrollView>
@@ -50,7 +49,7 @@
             android:layout_height="@dimen/icon_medium"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="إرفاق ملف"
-            android:src="@drawable/ic_add"
+            android:src="@drawable/ic_launcher_foreground"
             android:tint="@color/gold_primary" />
 
         <com.google.android.material.textfield.TextInputLayout
@@ -83,9 +82,7 @@
             android:textSize="@dimen/text_body"
             android:textStyle="bold"
             app:cornerRadius="@dimen/radius_full"
-            app:backgroundTint="@color/gold_primary"
-            app:icon="@drawable/ic_send"
-            app:iconTint="@color/background_primary" />
+            app:backgroundTint="@color/gold_primary" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_stop_generation"
